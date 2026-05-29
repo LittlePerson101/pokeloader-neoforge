@@ -1,0 +1,13 @@
+{
+  "itemGroup.pokeloader": "Example Mod Tab",
+  "block.pokeloader.example_block": "Example Block",
+  "item.pokeloader.example_item": "Example Item",
+
+  "pokeloader.configuration.title": "pokeloader Configs",
+  "pokeloader.configuration.section.pokeloader.common.toml": "pokeloader Configs",
+  "pokeloader.configuration.section.pokeloader.common.toml.title": "pokeloader Configs",
+  "pokeloader.configuration.items": "Item List",
+  "pokeloader.configuration.logDirtBlock": "Log Dirt Block",
+  "pokeloader.configuration.magicNumberIntroduction": "Magic Number Text",
+  "pokeloader.configuration.magicNumber": "Magic Number"
+}
